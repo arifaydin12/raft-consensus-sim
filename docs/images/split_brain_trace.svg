@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 428" width="960" height="428" role="img">
+  <rect x="0" y="0" width="960" height="428" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="36" y="40" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700">raft-consensus-sim — 5-Node Split-Brain Partition &amp; Recovery Trace</text>
+  <text x="36" y="63" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Generated directly by ClusterSimulator (split-brain, seed=20261129) with per-tick invariant checking</text>
+  <line x1="120.0" y1="86" x2="120.0" y2="318" stroke="#21262d" stroke-width="1"/>
+  <text x="120.0" y="338" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">t=0</text>
+  <line x1="280.8" y1="86" x2="280.8" y2="318" stroke="#21262d" stroke-width="1"/>
+  <text x="280.8" y="338" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">t=41</text>
+  <line x1="441.6" y1="86" x2="441.6" y2="318" stroke="#21262d" stroke-width="1"/>
+  <text x="441.6" y="338" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">t=82</text>
+  <line x1="602.4" y1="86" x2="602.4" y2="318" stroke="#21262d" stroke-width="1"/>
+  <text x="602.4" y="338" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">t=123</text>
+  <line x1="763.2" y1="86" x2="763.2" y2="318" stroke="#21262d" stroke-width="1"/>
+  <text x="763.2" y="338" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">t=164</text>
+  <line x1="924.0" y1="86" x2="924.0" y2="318" stroke="#21262d" stroke-width="1"/>
+  <text x="924.0" y="338" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">t=205</text>
+  <text x="36" y="119" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700">Node 0</text>
+  <rect x="120.00" y="102" width="58.83" height="24" rx="3" fill="#30363d"/>
+  <rect x="178.83" y="102" width="572.60" height="24" rx="3" fill="#30363d"/>
+  <rect x="751.43" y="102" width="172.57" height="24" rx="3" fill="#30363d"/>
+  <text x="36" y="163" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700">Node 1</text>
+  <rect x="120.00" y="146" width="54.91" height="24" rx="3" fill="#30363d"/>
+  <rect x="174.91" y="146" width="286.30" height="24" rx="3" fill="#30363d"/>
+  <rect x="461.21" y="146" width="54.91" height="24" rx="3" fill="#d29922"/>
+  <rect x="516.12" y="146" width="407.88" height="24" rx="3" fill="#30363d"/>
+  <text x="36" y="207" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700">Node 2</text>
+  <rect x="120.00" y="190" width="58.83" height="24" rx="3" fill="#30363d"/>
+  <rect x="178.83" y="190" width="286.30" height="24" rx="3" fill="#30363d"/>
+  <rect x="465.13" y="190" width="50.99" height="24" rx="3" fill="#30363d"/>
+  <rect x="516.12" y="190" width="407.88" height="24" rx="3" fill="#30363d"/>
+  <text x="36" y="251" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700">Node 3</text>
+  <rect x="120.00" y="234" width="58.83" height="24" rx="3" fill="#30363d"/>
+  <rect x="178.83" y="234" width="278.46" height="24" rx="3" fill="#30363d"/>
+  <rect x="457.29" y="234" width="54.91" height="24" rx="3" fill="#d29922"/>
+  <rect x="512.20" y="234" width="11.77" height="24" rx="3" fill="#d29922"/>
+  <rect x="523.96" y="234" width="400.04" height="24" rx="3" fill="#3fb950"/>
+  <text x="723.98" y="250" text-anchor="middle" fill="#0d1117" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">T3</text>
+  <text x="36" y="295" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700">Node 4</text>
+  <rect x="120.00" y="278" width="50.99" height="24" rx="3" fill="#30363d"/>
+  <rect x="170.99" y="278" width="11.77" height="24" rx="3" fill="#d29922"/>
+  <rect x="182.75" y="278" width="568.68" height="24" rx="3" fill="#3fb950"/>
+  <text x="467.09" y="294" text-anchor="middle" fill="#0d1117" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">T1</text>
+  <rect x="751.43" y="278" width="172.57" height="24" rx="3" fill="#30363d"/>
+  <line x1="394.5" y1="84" x2="394.5" y2="318" stroke="#f85149" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="398.5" y="80" fill="#f85149" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">PARTITION</text>
+  <line x1="747.5" y1="84" x2="747.5" y2="318" stroke="#58a6ff" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="751.5" y="80" fill="#58a6ff" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">HEAL</text>
+  <rect x="36" y="366" width="14" height="14" rx="3" fill="#3fb950"/>
+  <text x="56" y="377" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Leader (with Term)</text>
+  <rect x="200" y="366" width="14" height="14" rx="3" fill="#d29922"/>
+  <text x="220" y="377" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Candidate</text>
+  <rect x="315" y="366" width="14" height="14" rx="3" fill="#30363d"/>
+  <text x="335" y="377" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Follower</text>
+  <rect x="425" y="366" width="14" height="14" rx="3" fill="#f85149"/>
+  <text x="445" y="377" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Crashed / Partition</text>
+  <text x="924" y="377" text-anchor="end" fill="#58a6ff" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">committed=6 | rpcs=473 (dropped=107)</text>
+</svg>

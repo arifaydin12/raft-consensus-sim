@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" aria-label="raft-consensus-sim Architecture">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3fb950"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f85149"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="410" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="36" y="40" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700">raft-consensus-sim — Deterministic Engine &amp; Safety Verifier</text>
+  <text x="36" y="63" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Pure Raft State Machine  •  Fault-Injection Discrete Network  •  Per-Tick 4-Invariant Oracle  •  SVG Trace Export</text>
+
+  <!-- Raft Cluster Nodes -->
+  <rect x="36" y="96" width="278" height="202" rx="12" fill="#11161d" stroke="#30363d" stroke-width="1.5"/>
+  <text x="175" y="124" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">RaftNode State Machines</text>
+
+  <rect x="56" y="142" width="238" height="42" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.2"/>
+  <text x="175" y="167" text-anchor="middle" fill="#3fb950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Leader Election + Term Guard</text>
+
+  <rect x="56" y="194" width="238" height="42" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.2"/>
+  <text x="175" y="219" text-anchor="middle" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Log Replication &amp; Fast Backtrack</text>
+
+  <rect x="56" y="246" width="238" height="40" rx="8" fill="#161b22" stroke="#d29922" stroke-width="1.2"/>
+  <text x="175" y="270" text-anchor="middle" fill="#d29922" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Replicated KV State Machine</text>
+
+  <!-- Discrete Network & Fault Injector -->
+  <rect x="362" y="96" width="256" height="202" rx="12" fill="#11161d" stroke="#f85149" stroke-width="1.5"/>
+  <text x="490" y="124" text-anchor="middle" fill="#f85149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Fault-Injection Network</text>
+
+  <text x="490" y="160" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Asymmetric/Symmetric Partitions</text>
+  <text x="490" y="186" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Configurable RPC Drop Rate</text>
+  <text x="490" y="212" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Variable Delivery Latency Jitter</text>
+  <text x="490" y="238" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Node Crash &amp; State Recovery</text>
+  <text x="490" y="272" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">100% deterministic via PRNG seed</text>
+
+  <!-- Safety Oracle & SVG Exporter -->
+  <rect x="666" y="96" width="258" height="202" rx="12" fill="#11161d" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="795" y="124" text-anchor="middle" fill="#3fb950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Per-Tick Safety Oracle</text>
+
+  <text x="686" y="160" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">1. Election Safety (≤1 leader/term)</text>
+  <text x="686" y="186" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">2. Log Matching Property</text>
+  <text x="686" y="212" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">3. Leader Completeness</text>
+  <text x="686" y="238" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">4. State Machine Safety</text>
+  <rect x="686" y="254" width="218" height="30" rx="6" fill="#161b22" stroke="#bc8cff" stroke-width="1.2"/>
+  <text x="795" y="273" text-anchor="middle" fill="#bc8cff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700">SVG Cluster Timeline Exporter</text>
+
+  <!-- Arrows -->
+  <path d="M 314 176 L 360 176" fill="none" stroke="#58a6ff" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <path d="M 362 216 L 316 216" fill="none" stroke="#f85149" stroke-width="2" marker-end="url(#arr-red)"/>
+  <path d="M 618 196 L 664 196" fill="none" stroke="#3fb950" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- Bottom strip -->
+  <rect x="36" y="322" width="888" height="62" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="480" y="348" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Zero External Dependencies • C++20 (-Wall -Wextra -Werror -pedantic) • Verified under UndefinedBehaviorSanitizer &amp; Chaos Fuzzing</text>
+  <text x="480" y="370" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">RequestVote  |  AppendEntries  |  Conflict Backtracking  |  Section 5.4.1 Up-to-Date Log Check  |  Leader NOOP Commit</text>
+</svg>
+

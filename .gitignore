@@ -1,0 +1,7 @@
+build/
+*.o
+*.d
+*.svg.tmp
+.DS_Store
+*.dSYM/
+

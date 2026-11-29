@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-label="raft-consensus-sim Benchmark Results">
+  <rect x="0" y="0" width="960" height="390" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <text x="36" y="40" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700">raft-consensus-sim — Cluster Scaling &amp; Packet-Loss Benchmark</text>
+  <text x="36" y="63" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">200 Client Proposals/Run  •  Apple Silicon (arm64, Apple clang 16.0.0, -O2)  •  All 4 Safety Invariants Verified</text>
+
+  <!-- Row 1: 3-node 0% loss -->
+  <text x="36" y="114" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">3-Node (0% loss)</text>
+  <rect x="210" y="96" width="440" height="24" rx="6" fill="#21262d"/>
+  <rect x="210" y="96" width="146" height="24" rx="6" fill="#3fb950"/>
+  <text x="668" y="113" fill="#3fb950" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700">856 RPCs | 0.41 ms | 201/200 committed</text>
+
+  <!-- Row 2: 5-node 0% loss -->
+  <text x="36" y="156" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">5-Node (0% loss)</text>
+  <rect x="210" y="138" width="440" height="24" rx="6" fill="#21262d"/>
+  <rect x="210" y="138" width="291" height="24" rx="6" fill="#58a6ff"/>
+  <text x="668" y="155" fill="#58a6ff" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700">1,712 RPCs | 0.69 ms | 201/200 committed</text>
+
+  <!-- Row 3: 7-node 0% loss -->
+  <text x="36" y="198" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">7-Node (0% loss)</text>
+  <rect x="210" y="180" width="440" height="24" rx="6" fill="#21262d"/>
+  <rect x="210" y="180" width="440" height="24" rx="6" fill="#bc8cff"/>
+  <text x="668" y="197" fill="#bc8cff" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700">2,586 RPCs | 0.87 ms | 201/200 committed</text>
+
+  <!-- Row 4: 5-node 10% loss -->
+  <text x="36" y="240" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">5-Node (10% loss)</text>
+  <rect x="210" y="222" width="440" height="24" rx="6" fill="#21262d"/>
+  <rect x="210" y="222" width="276" height="24" rx="6" fill="#d29922"/>
+  <text x="668" y="239" fill="#d29922" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700">1,620 RPCs | 0.59 ms | 201/200 committed</text>
+
+  <!-- Row 5: 5-node 25% loss -->
+  <text x="36" y="282" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">5-Node (25% loss)</text>
+  <rect x="210" y="264" width="440" height="24" rx="6" fill="#21262d"/>
+  <rect x="210" y="264" width="254" height="24" rx="6" fill="#f85149"/>
+  <text x="668" y="281" fill="#f85149" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700">1,491 RPCs | 0.59 ms | 201/200 committed</text>
+
+  <!-- KPI strip -->
+  <rect x="36" y="310" width="284" height="58" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="54" y="333" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Initial Election Convergence</text>
+  <text x="54" y="355" fill="#3fb950" font-family="'SFMono-Regular', Consolas, monospace" font-size="15.5" font-weight="700">16–19 ticks across 3–7 nodes</text>
+
+  <rect x="338" y="310" width="284" height="58" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="356" y="333" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Chaos Fuzz Verification</text>
+  <text x="356" y="355" fill="#58a6ff" font-family="'SFMono-Regular', Consolas, monospace" font-size="15.5" font-weight="700">10 Seeds (15% loss + crashes)</text>
+
+  <rect x="640" y="310" width="284" height="58" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="658" y="333" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Safety Invariant Violations</text>
+  <text x="658" y="355" fill="#3fb950" font-family="'SFMono-Regular', Consolas, monospace" font-size="15.5" font-weight="700">0 / 0 across all test suites</text>
+</svg>
+
